@@ -1,0 +1,15 @@
+# CPU import and configuration check for Linux, Python 3.11.
+# This list excludes ROM installers and unrelated environment suites.
+ale-py==0.9.0
+chex==0.1.87
+cloudpickle==3.1.1
+einops==0.8.1
+elements==3.19.1
+jax==0.4.33
+jaxlib==0.4.33
+ninjax==3.5.1
+numpy==1.26.4
+optax==0.2.3
+Pillow==11.3.0
+portal==3.5.0
+ruamel.yaml==0.18.10

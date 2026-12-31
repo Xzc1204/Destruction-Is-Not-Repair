@@ -1,0 +1,4 @@
+# Full Linux environment for the protocol in docs/protocol.md.
+-r requirements-model-cpu.txt
+jax[cuda12]==0.4.33
+nvidia-cuda-nvcc-cu12==12.1.105
